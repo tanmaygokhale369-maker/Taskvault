@@ -194,3 +194,7 @@ npm run test:integration
 ## Screenshots
 
 > Add screenshots of the Sign In page, Task Dashboard (with overview cards & filters), Create/Edit Task modal, and Profile page here after running the application locally.
+> <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f6b689d1-e111-4e5c-8980-a9a8c2075e4a" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d0d8a5fe-b724-4755-96fc-8bd6b33b02e8" />
+
+
